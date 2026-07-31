@@ -1,0 +1,2 @@
+risk_id,category,scenario,cause,impact,likelihood,severity,existing_controls,planned_controls,owner,residual_risk,status
+R-001,,,,,,,,,,,open

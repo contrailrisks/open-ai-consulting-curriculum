@@ -1,0 +1,9 @@
+proposal_id,service_line,cycle_hours,search_hours,review_hours,rework_count,won
+P-001,Cloud,42,2.0,3.5,2,yes
+P-002,Risk,61,4.5,5.0,4,no
+P-003,Data,28,1.0,2.0,1,yes
+P-004,Cloud,75,5.5,6.0,5,no
+P-005,Security,36,2.5,4.0,2,yes
+P-006,Risk,49,3.0,3.0,3,yes
+P-007,Data,31,1.5,2.5,1,no
+P-008,Security,57,4.0,5.5,4,yes

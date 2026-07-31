@@ -1,0 +1,2 @@
+run_id,case_id,model_version,prompt_version,result,score,pass_fail,reviewer,failure_category,notes
+RUN-001,E-001,,,,,,,,

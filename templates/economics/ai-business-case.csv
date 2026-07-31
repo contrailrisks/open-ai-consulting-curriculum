@@ -1,0 +1,8 @@
+metric,baseline,conservative,expected,optimistic,unit,assumption_source
+annual_volume,,,,,transactions,
+current_cost_per_transaction,,,,,currency,
+future_cost_per_transaction,,,,,currency,
+implementation_cost,,,,,currency,
+annual_operating_cost,,,,,currency,
+annual_realised_benefit,,,,,currency,
+payback_months,,,,,months,

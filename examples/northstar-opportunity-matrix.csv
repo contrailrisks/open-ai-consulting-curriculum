@@ -1,0 +1,6 @@
+opportunity_id,problem,desired_outcome,business_value_1_5,process_fit_1_5,data_readiness_1_5,technical_feasibility_1_5,risk_1_5_high,adoption_complexity_1_5_high,time_to_value_1_5,recommendation,notes
+O-001,Staff cannot find approved proposal content,Reduce search time and improve source traceability,4,4,3,4,3,3,4,investigate now,Start with approved service content and restricted pilot scope
+O-002,Proposal drafts are inconsistent,Improve first-draft consistency,4,4,2,4,4,4,3,after process and data work,"Requires approved templates, review and provenance"
+O-003,Pricing approvals are slow,Reduce commercial approval time,5,2,2,2,5,4,2,do not automate now,High accountability and weak data
+O-004,Opportunity records are incomplete,Improve CRM data quality,3,2,3,5,2,2,5,use conventional workflow,Mandatory fields and validation are simpler
+O-005,Reviewers repeat the same corrections,Reduce avoidable quality issues,4,4,3,4,3,3,4,investigate now,Could use approved rules plus review guidance

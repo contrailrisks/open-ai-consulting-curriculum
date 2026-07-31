@@ -1,0 +1,4 @@
+risk_id,category,scenario,cause,impact,likelihood,severity,existing_controls,planned_controls,owner,residual_risk,status
+R-001,confidentiality,User receives content from a restricted client folder,Retrieval ignores source permissions,Client confidentiality breach,medium,high,Repository permissions,Permission-aware retrieval and negative tests,CISO,medium,open
+R-002,quality,Draft includes outdated service claim,Stale source remains indexed,Misleading proposal,high,medium,Human review,Source status metadata and expiry review,Operations,medium,open
+R-003,adoption,Senior reviewers refuse to use the system,Role impact and trust concerns not addressed,Pilot does not produce value,medium,medium,None,Co-design and reviewer training,COO,low,open

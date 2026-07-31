@@ -1,0 +1,4 @@
+metric,definition,baseline,target,source,frequency,owner
+meaningful_use_rate,,,,,,
+human_override_rate,,,,,,
+exception_rate,,,,,,
