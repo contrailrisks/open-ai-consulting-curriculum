@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,8 +21,8 @@ Run a mock discovery call with a sponsor who insists that the company needs a ch
 
 ## Deliverables
 
-- `Discovery-Interview-Notes.md`
-- `Assumption-Log.csv`
+- `Discovery-Interview-Notes.md` (use the [Discovery Call Guide template](../../templates/discovery/discovery-call-guide.md) as a starting point)
+- `Assumption-Log.csv` (use the [Assumption Log template](../../templates/discovery/assumption-log.csv) as a starting point)
 
 ## Review rubric
 

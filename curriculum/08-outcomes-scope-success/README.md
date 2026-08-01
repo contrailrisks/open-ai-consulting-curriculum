@@ -44,3 +44,7 @@ Create a project charter for one selected Northstar opportunity.
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 7: Assessing AI Opportunities](../07-assessing-ai-opportunities/README.md) | Next: [Lecture 9: Commercial and Delivery Models](../09-commercial-delivery-models/README.md)

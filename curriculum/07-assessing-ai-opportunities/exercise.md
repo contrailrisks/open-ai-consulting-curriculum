@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,8 +21,8 @@ Assess at least five Northstar opportunities and recommend a prioritised portfol
 
 ## Deliverables
 
-- `AI-Opportunity-Matrix.csv`
-- `Opportunity-Recommendation.md`
+- `AI-Opportunity-Matrix.csv` (use the [AI Opportunity Matrix template](../../templates/opportunity-assessment/ai-opportunity-matrix.csv) as a starting point)
+- `Opportunity-Recommendation.md` (use the [Opportunity Recommendation template](../../templates/opportunity-assessment/opportunity-recommendation.md) as a starting point)
 
 ## Review rubric
 

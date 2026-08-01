@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,8 +21,8 @@ Map Northstar's proposal-development process and identify measurable pain points
 
 ## Deliverables
 
-- `Current-State-Process-Map.drawio`
-- `Process-Baseline.csv`
+- `Current-State-Process-Map.drawio` (use the [Process Map Guide template](../../templates/process/process-map-guide.md) as a starting point)
+- `Process-Baseline.csv` (use the [Process Inventory template](../../templates/process/process-inventory.csv) as a starting point)
 
 ## Review rubric
 

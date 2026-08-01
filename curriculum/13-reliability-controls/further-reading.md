@@ -2,6 +2,14 @@
 
 Use current, authoritative and primary sources where practical.
 
+## Recommended sources
+
+- **"Reduce hallucinations" (Claude Docs, Anthropic).** https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations — official guidance on techniques (permission to abstain, quote grounding, citation, best-of-N checks) directly relevant to designing fallback and abstention behaviour; framed around Claude specifically, so treat the underlying principles as more portable than the exact prompts.
+- **OWASP Top 10 for LLM Applications (2025 edition).** https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/ — a structured list of failure and abuse categories (prompt injection, excessive agency, unbounded consumption) that maps well onto the module's normal/edge/failure condition framing; check for a newer edition before citing rankings.
+- **NIST AI 600-1, "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile" (NIST, 2024).** https://www.nist.gov/itl/ai-risk-management-framework — a government catalogue of generative AI risks and over 400 mitigation actions; useful as a checklist when allocating control ownership across a design.
+- **Claude API error handling and status code reference (Anthropic).** https://platform.claude.com/docs/en/api/errors — official documentation distinguishing retryable from non-retryable failures and idempotency concerns, relevant to designing input, output and escalation controls at the system boundary.
+- **"Hidden Technical Debt in Machine Learning Systems" (D. Sculley et al., Google, NeurIPS 2015).** https://papers.neurips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf — a peer-reviewed paper on how ML systems accumulate hidden failure modes (entanglement, feedback loops, undeclared consumers); predates generative AI but the systemic-risk framing still applies directly to control design and ownership.
+
 ## Suggested source types
 
 - Official model and platform documentation

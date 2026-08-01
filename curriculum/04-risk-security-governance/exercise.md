@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,7 +21,7 @@ Produce a preliminary risk register and permitted-use statement for the Northsta
 
 ## Deliverables
 
-- `AI-Risk-Register.csv`
+- `AI-Risk-Register.csv` (use the [AI Risk Register template](../../templates/risk/ai-risk-register.csv) as a starting point)
 - `Permitted-Use-Statement.md`
 
 ## Review rubric

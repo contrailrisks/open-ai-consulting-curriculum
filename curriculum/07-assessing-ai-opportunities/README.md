@@ -43,3 +43,7 @@ Assess at least five Northstar opportunities and recommend a prioritised portfol
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 6: Business Process Discovery](../06-business-process-discovery/README.md) | Next: [Lecture 8: Outcomes, Scope and Success](../08-outcomes-scope-success/README.md)

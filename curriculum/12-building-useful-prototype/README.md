@@ -44,3 +44,7 @@ Build a small prototype for one Northstar workflow using code or low-code tools.
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 11: Workflow and Agent Design](../11-workflow-agent-design/README.md) | Next: [Lecture 13: Reliability and Controls](../13-reliability-controls/README.md)

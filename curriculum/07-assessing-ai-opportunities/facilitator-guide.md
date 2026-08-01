@@ -23,12 +23,28 @@ business problem was understood.
 
 ## Facilitation guidance
 
-- Ask for evidence when learners make confident claims.
-- Reward simpler designs where they meet the outcome.
-- Challenge unbounded use of AI.
-- Ask who owns each decision and control.
-- Make uncertainty explicit.
-- Avoid turning the session into a product demonstration.
+Northstar's brief already contains the trap this module is designed to expose: senior
+management asked for "an AI assistant" before anyone defined the problem. Expect a first wave
+of group answers that quietly accept the chatbot framing and spend their time deciding what
+the chatbot should do, rather than asking whether a chatbot is the right shape of intervention
+at all. Interrupt this early — ask groups to name the underlying business problem in one
+sentence with no mention of AI, before they touch the scoring template.
+
+Watch for groups treating the opportunity score as the deliverable rather than as a discussion
+aid. A group that produces a single weighted number and calls it done has skipped the module.
+Push them to explain why they weighted feasibility over strategic value, or vice versa, and
+whether a different but equally reasonable weighting would have changed the recommendation.
+
+Groups that recommend "act now" on proposal drafting without mentioning the state of the CRM,
+the proposal library, or the DPO's open questions about data sources are exhibiting the most
+common failure mode of this module: treating suitability (can a model plausibly do this) as
+sufficient justification, without checking readiness (can the organisation deliver it safely
+right now). Ask directly: "if you started tomorrow, what would go wrong in week one?"
+
+Keep at least one group honest about the "do not pursue" and "improve the process first"
+categories — they are usually the first casualties of exercise time pressure because they feel
+like giving up. A group that recommends nothing but "build it" across every candidate
+opportunity has not engaged with the prioritisation framework.
 
 ## Common misconceptions to challenge
 
@@ -38,13 +54,31 @@ business problem was understood.
 
 ## Debrief questions
 
-- Which assumption had the greatest effect on the answer?
-- Which stakeholder was missing?
-- Which risk was initially overlooked?
-- Did the proposed solution become more or less complex after review?
-- What would prevent this work from being used in a real engagement?
+- Which candidate opportunity did your group discard, and what evidence from the case pack —
+  not intuition — led you to discard it? A strong answer cites specific case evidence (the
+  incomplete CRM fields, the "mixed status and quality" proposal library, the DPO's open
+  questions); a weak answer says the idea "felt riskier" without pointing at anything in the
+  case.
+- Where did your group's assessment implicitly assume better data than the case actually
+  describes? This is the question most groups struggle with, because filling small data gaps
+  with reasonable-sounding assumptions happens unconsciously. Push for one specific instance.
+- If the CEO's timeline pressure and the Finance Director's conservatism pulled in opposite
+  directions on your top recommendation, how did you resolve it, and did you write that
+  trade-off down anywhere a client could read it?
+- Did any group's recommendation touch a use case that could plausibly be regulated as
+  high-risk (for example, anything influencing pricing or client-facing decisions without
+  review)? Did they treat that as part of the assessment or as a problem for later?
+- What would a Head of Delivery reviewer challenge first in your recommendation, given their
+  documented concern that reused content may be inaccurate or inappropriate for a new client?
 
 ## Facilitator preparation
 
-Review the Northstar case, the relevant templates and one worked example before the
-session. Facilitators should disclose where their own experience is limited.
+Read the Northstar case pack in full, including the event injects, before the session — several
+debrief questions depend on details (the CRM's incomplete fields, the DPO's unanswered
+questions, the proposal library's mixed quality) that learners will only surface if you can
+recognise when they've missed them. Prepare one worked example of an opportunity that scores
+well on value but poorly on readiness, and one that scores the reverse, so you can illustrate
+that the two axes genuinely pull apart in practice. Be ready to name a real trade-off from your
+own experience where a technically superior option lost to a less risky one — this session goes
+badly if it reads as an abstract scoring exercise rather than a genuine account of how these
+decisions get made and defended.

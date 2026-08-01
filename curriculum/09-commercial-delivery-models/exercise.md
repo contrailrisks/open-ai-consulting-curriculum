@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,8 +21,8 @@ Prepare assessment, pilot and production offers for the Northstar case.
 
 ## Deliverables
 
-- `Commercial-Proposal.md`
-- `Pricing-Rationale.md`
+- `Commercial-Proposal.md` (use the [Statement of Work template](../../templates/engagement/statement-of-work.md) as a starting point)
+- `Pricing-Rationale.md` (use the [AI Business Case template](../../templates/economics/ai-business-case.csv) as a starting point)
 
 ## Review rubric
 

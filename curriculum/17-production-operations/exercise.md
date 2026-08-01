@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,9 +21,9 @@ Create the Northstar production runbook and readiness review.
 
 ## Deliverables
 
-- `Production-Readiness-Checklist.md`
-- `AI-Operations-Runbook.md`
-- `RACI.csv`
+- `Production-Readiness-Checklist.md` (use the [Production Readiness Checklist template](../../templates/operations/production-readiness-checklist.md) as a starting point)
+- `AI-Operations-Runbook.md` (use the [AI Operations Runbook template](../../templates/operations/ai-operations-runbook.md) as a starting point)
+- `RACI.csv` (use the [RACI template](../../templates/operations/raci.csv) as a starting point)
 
 ## Review rubric
 

@@ -18,17 +18,25 @@ Teach problem-led consulting and disciplined diagnosis.
 
 ## Opening prompt
 
-Ask learners to describe a situation where a technology solution was proposed before the
-business problem was understood.
+Role-play the CEO for two minutes: announce that Northstar is "getting an AI chatbot for
+proposals" and that you want to hear the plan. Watch which learners start designing
+immediately and which ones stop to ask what problem the chatbot is meant to solve — that
+split is the whole session in miniature.
 
 ## Facilitation guidance
 
-- Ask for evidence when learners make confident claims.
-- Reward simpler designs where they meet the outcome.
-- Challenge unbounded use of AI.
-- Ask who owns each decision and control.
-- Make uncertainty explicit.
-- Avoid turning the session into a product demonstration.
+- If a learner starts describing a solution within the first few minutes of a discovery
+  role-play, stop them and ask what evidence they have gathered so far. Usually the answer
+  is none.
+- Push discovery questions past the generic. "Tell me about the process" is weak; "how long
+  does search actually take, and does that match what current-process.md reports" is strong.
+- When a learner states something a Northstar stakeholder said as if it were a fact, ask
+  them to reclassify it: observed fact, stakeholder belief, or untested assumption.
+- Reward learners who explicitly decline part of the engagement (for example, refusing to
+  own model-evaluation governance without a named owner) rather than treating broad scope
+  as a sign of competence.
+- Watch for learners who use technical vocabulary to sound authoritative without it adding
+  information; ask them to restate the point in plain language.
 
 ## Common misconceptions to challenge
 
@@ -38,13 +46,27 @@ business problem was understood.
 
 ## Debrief questions
 
-- Which assumption had the greatest effect on the answer?
-- Which stakeholder was missing?
-- Which risk was initially overlooked?
-- Did the proposed solution become more or less complex after review?
-- What would prevent this work from being used in a real engagement?
+- A weak answer takes "introduce AI" as the brief; a strong answer can state, specifically,
+  what outcome Northstar's leadership actually wants and what evidence from the case pack
+  supports that reading, distinct from the chatbot they initially proposed.
+- Ask groups which Northstar stakeholder statement they treated as fact during the
+  exercise, and challenge them to defend that classification — the common trap is treating
+  the CEO's belief that "competitors are moving faster" as a justification for scope or
+  urgency rather than as an unverified belief.
+- Ask each group to state the boundary of their own proposed engagement: what would they
+  explicitly decline to own, given that "no business unit has agreed to own model
+  evaluation after the pilot"?
+- Ask what one thing they would say no to if they were advising Northstar's CEO directly,
+  and what they would offer instead.
+- Ask which discovery question they wish they had asked earlier, and why it would have
+  changed their approach.
 
 ## Facilitator preparation
 
-Review the Northstar case, the relevant templates and one worked example before the
-session. Facilitators should disclose where their own experience is limited.
+Rehearse the CEO role-play (or another stakeholder) so you can improvise plausible but
+evasive answers when learners ask good discovery questions — the exercise is more useful
+if the "client" does not simply hand over the case pack's contents. Re-read
+stakeholders.md so you can point out, in the debrief, at least one belief-versus-fact
+distinction the group missed. Facilitators should disclose where their own client-facing
+experience is limited, since this module rewards judgement under ambiguity more than
+technical correctness.

@@ -44,3 +44,7 @@ Create an evaluation plan, dataset and initial results for the Northstar prototy
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 13: Reliability and Controls](../13-reliability-controls/README.md) | Next: [Lecture 15: AI Economics and Business Impact](../15-ai-economics-impact/README.md)

@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,9 +21,9 @@ Create a stakeholder-specific adoption and communication plan.
 
 ## Deliverables
 
-- `AI-Adoption-Plan.md`
+- `AI-Adoption-Plan.md` (use the [AI Adoption Plan template](../../templates/adoption/ai-adoption-plan.md) as a starting point)
 - `Training-Outline.md`
-- `Adoption-Metrics.csv`
+- `Adoption-Metrics.csv` (use the [Adoption Metrics template](../../templates/adoption/adoption-metrics.csv) as a starting point)
 
 ## Review rubric
 

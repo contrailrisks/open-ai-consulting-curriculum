@@ -42,3 +42,7 @@ Classify twenty proposed business solutions by technical approach and justify ea
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Next: [Lecture 2: How Language Models Work](../02-how-language-models-work/README.md)

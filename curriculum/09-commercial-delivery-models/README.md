@@ -43,3 +43,7 @@ Prepare assessment, pilot and production offers for the Northstar case.
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 8: Outcomes, Scope and Success](../08-outcomes-scope-success/README.md) | Next: [Lecture 10: Context and Knowledge Engineering](../10-context-knowledge-engineering/README.md)

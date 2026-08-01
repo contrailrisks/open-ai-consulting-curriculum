@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 - 2026-08-01
+
+- Rewrote lecture notes and facilitator guides across all 18 modules to remove
+  duplicated boilerplate and add module-specific depth
+- Added regulatory and agentic-tooling content (EU AI Act, GDPR, MCP) to relevant modules
+- Added cross-links between exercises, templates, case studies and adjacent modules
+- Added verified further-reading sources to all modules and the reading list
+- Added a full healthcare-clinic case study to match the Northstar case in depth
+
 ## 0.1.0 - 2026-07-31
 
 - Initial open curriculum structure

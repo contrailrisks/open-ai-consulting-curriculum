@@ -2,6 +2,14 @@
 
 Use current, authoritative and primary sources where practical.
 
+## Recommended sources
+
+- **Site Reliability Engineering: How Google Runs Production Systems, edited by Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (O'Reilly / Google, freely available at sre.google).** https://sre.google/books/ — the foundational text on monitoring, incident response, on-call and change management for production systems; not AI-specific, so apply the operational discipline (SLOs, error budgets, postmortems) to an AI system's own failure modes rather than expecting AI-specific content.
+- **"Reduce hallucinations" (Claude Docs, Anthropic).** https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations — relevant to defining what to monitor for in production, since hallucination and grounding failures are a production risk category distinct from traditional software bugs.
+- **OWASP Top 10 for LLM Applications (2025 edition).** https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/ — a checklist of AI-specific production risks (unbounded consumption, supply chain, sensitive information disclosure) relevant to building a production-readiness checklist and incident taxonomy; check for a newer edition before citing rankings.
+- **"Hidden Technical Debt in Machine Learning Systems" (D. Sculley et al., Google, NeurIPS 2015).** https://papers.neurips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf — a peer-reviewed paper on why ML systems accumulate maintenance burden differently from traditional software (data dependencies, feedback loops, configuration debt); directly relevant to planning for model, prompt, data and vendor change over time.
+- **"Rules of Machine Learning: Best Practices for ML Engineering" (Martin Zinkevich, Google).** https://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf — later sections cover monitoring, staleness and slow feedback loops in production ML systems; predates generative AI, so read for the operational principles rather than the specific tooling.
+
 ## Suggested source types
 
 - Official model and platform documentation

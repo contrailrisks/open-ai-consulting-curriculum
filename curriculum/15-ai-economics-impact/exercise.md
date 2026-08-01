@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,8 +21,8 @@ Build a three-scenario business case for the Northstar solution.
 
 ## Deliverables
 
-- `AI-Business-Case.csv`
-- `Executive-Business-Case.md`
+- `AI-Business-Case.csv` (use the [AI Business Case template](../../templates/economics/ai-business-case.csv) as a starting point)
+- `Executive-Business-Case.md` (use the [Executive Business Case template](../../templates/economics/executive-business-case.md) as a starting point)
 
 ## Review rubric
 

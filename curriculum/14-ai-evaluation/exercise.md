@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,9 +21,9 @@ Create an evaluation plan, dataset and initial results for the Northstar prototy
 
 ## Deliverables
 
-- `Evaluation-Plan.md`
-- `Evaluation-Dataset.csv`
-- `Evaluation-Results.csv`
+- `Evaluation-Plan.md` (use the [Evaluation Plan template](../../templates/evaluation/evaluation-plan.md) as a starting point)
+- `Evaluation-Dataset.csv` (use the [Evaluation Dataset template](../../templates/evaluation/evaluation-dataset.csv) as a starting point)
+- `Evaluation-Results.csv` (use the [Evaluation Results template](../../templates/evaluation/evaluation-results.csv) as a starting point)
 
 ## Review rubric
 

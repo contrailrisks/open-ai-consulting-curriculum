@@ -43,3 +43,7 @@ Build a three-scenario business case for the Northstar solution.
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 14: AI Evaluation](../14-ai-evaluation/README.md) | Next: [Lecture 16: Adoption and Change](../16-adoption-change/README.md)

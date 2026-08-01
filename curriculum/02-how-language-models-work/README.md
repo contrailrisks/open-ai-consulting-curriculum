@@ -42,3 +42,7 @@ Design the same task as a prompt-only workflow, a retrieval-supported workflow a
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 1: What AI Is and Is Not](../01-what-ai-is/README.md) | Next: [Lecture 3: The AI Application Stack](../03-ai-application-stack/README.md)

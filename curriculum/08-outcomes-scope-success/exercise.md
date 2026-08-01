@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,8 +21,8 @@ Create a project charter for one selected Northstar opportunity.
 
 ## Deliverables
 
-- `Project-Charter.md`
-- `Acceptance-Criteria.csv`
+- `Project-Charter.md` (use the [Project Charter template](../../templates/engagement/project-charter.md) as a starting point)
+- `Acceptance-Criteria.csv` (use the [Acceptance Criteria template](../../templates/engagement/acceptance-criteria.csv) as a starting point)
 - `Scope-and-Assumptions.md`
 
 ## Review rubric

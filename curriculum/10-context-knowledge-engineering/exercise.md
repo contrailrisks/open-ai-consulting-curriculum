@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -22,7 +22,7 @@ Design the knowledge and context architecture for an internal Northstar assistan
 ## Deliverables
 
 - `Knowledge-and-Context-Design.md`
-- `Data-Source-Register.csv`
+- `Data-Source-Register.csv` (use the [Data Source Register template](../../templates/architecture/data-source-register.csv) as a starting point)
 
 ## Review rubric
 

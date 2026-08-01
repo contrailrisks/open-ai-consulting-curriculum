@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -21,9 +21,9 @@ Present the full Northstar engagement to a mock steering committee and respond t
 
 ## Deliverables
 
-- `Executive-Presentation.md`
-- `Handover-Pack.md`
-- `Lessons-Learned.md`
+- `Executive-Presentation.md` (use the [Executive Readout template](../../templates/handover/executive-readout.md) as a starting point)
+- `Handover-Pack.md` (use the [Handover Pack template](../../templates/handover/handover-pack.md) as a starting point)
+- `Lessons-Learned.md` (use the [Lessons Learned template](../../templates/handover/lessons-learned.md) as a starting point)
 
 ## Review rubric
 

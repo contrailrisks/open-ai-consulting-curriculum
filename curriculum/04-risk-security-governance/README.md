@@ -43,3 +43,7 @@ Produce a preliminary risk register and permitted-use statement for the Northsta
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 3: The AI Application Stack](../03-ai-application-stack/README.md) | Next: [Lecture 5: The AI Consultant's Role](../05-consultant-role/README.md)

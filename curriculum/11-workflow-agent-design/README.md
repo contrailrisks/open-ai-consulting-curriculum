@@ -43,3 +43,7 @@ Create an end-to-end workflow specification with explicit human, code and model 
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 10: Context and Knowledge Engineering](../10-context-knowledge-engineering/README.md) | Next: [Lecture 12: Building a Useful Prototype](../12-building-useful-prototype/README.md)

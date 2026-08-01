@@ -44,3 +44,7 @@ Create a stakeholder-specific adoption and communication plan.
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 15: AI Economics and Business Impact](../15-ai-economics-impact/README.md) | Next: [Lecture 17: Production Operations](../17-production-operations/README.md)

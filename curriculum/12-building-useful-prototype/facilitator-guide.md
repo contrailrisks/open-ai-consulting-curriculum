@@ -23,12 +23,27 @@ business problem was understood.
 
 ## Facilitation guidance
 
-- Ask for evidence when learners make confident claims.
-- Reward simpler designs where they meet the outcome.
-- Challenge unbounded use of AI.
-- Ask who owns each decision and control.
-- Make uncertainty explicit.
-- Avoid turning the session into a product demonstration.
+Require every group to write their prototype's core assumption as a falsifiable sentence before
+they design anything, and reject "show that AI can help with proposals" as not specific enough —
+ask what a failed result would look like. Groups that cannot answer this quickly have written a
+mission statement, not a testable assumption, and need to go back before moving on.
+
+Watch closely for groups that treat "minimal" as license to skip permission-aware access on the
+delivery repository. This is the single most likely corner to be cut under exercise time
+pressure, and it is exactly the wrong one to cut given the CISO's documented concern and the
+case's security event inject. If a group's prototype design has no access control on delivery
+content, stop and ask what happens if a user asks for a restricted client's material — don't wait
+for the debrief to raise it.
+
+Push groups to describe their production gap honestly rather than as a formality tacked on at the
+end. A group whose production gap section is one vague sentence ("needs more testing") has not
+done the analysis; a strong group can name specific missing pieces — who owns model evaluation
+after the pilot, what happens if reviewer time increases rather than decreases, what security
+control exists only informally right now.
+
+If you introduce the incident event inject (an old client name nearly sent externally), use it to
+test whether groups' validation approach would actually have caught it — a generic "human review
+will catch this" answer is weaker than a specific deterministic check.
 
 ## Common misconceptions to challenge
 
@@ -38,13 +53,25 @@ business problem was understood.
 
 ## Debrief questions
 
-- Which assumption had the greatest effect on the answer?
-- Which stakeholder was missing?
-- Which risk was initially overlooked?
-- Did the proposed solution become more or less complex after review?
-- What would prevent this work from being used in a real engagement?
+- State your group's core assumption as a single falsifiable sentence. Would a neutral observer
+  agree on whether the pilot proved or disproved it?
+- Where did your prototype design deliberately cut a corner, and where did you refuse to, given
+  the twelve-week constraint? A strong answer distinguishes the two explicitly; a weak answer
+  treats every simplification as equally acceptable.
+- Does your design include a specific, checkable safeguard against sending a draft with a
+  superseded client reference, given the incident event in the case? What would that check
+  actually look like?
+- What does your production gap say about post-pilot ownership, and is that gap something the
+  client would find acceptable to read?
+- If reviewer time increased during your pilot instead of decreasing, would your design have
+  surfaced that as a measured result, or only as an impression someone mentioned afterward?
 
 ## Facilitator preparation
 
-Review the Northstar case, the relevant templates and one worked example before the
-session. Facilitators should disclose where their own experience is limited.
+Before the session, prepare one short example — real or realistic — of a prototype that looked
+impressive in a demo but had never been tested against messy real data, so you can use it to
+illustrate the gap between polish and evidence quickly rather than only asserting the point.
+Reread the constraints and event-injects files immediately beforehand, since this module draws
+directly on the twelve-week window, the CRM-replacement restriction, the security probe, and the
+incident event, and the debrief is much stronger when you can tie a group's design choice back to
+a specific case detail rather than a generic prototyping principle.

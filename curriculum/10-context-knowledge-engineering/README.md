@@ -43,3 +43,7 @@ Design the knowledge and context architecture for an internal Northstar assistan
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 9: Commercial and Delivery Models](../09-commercial-delivery-models/README.md) | Next: [Lecture 11: Workflow and Agent Design](../11-workflow-agent-design/README.md)

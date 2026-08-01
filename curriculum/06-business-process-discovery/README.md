@@ -43,3 +43,7 @@ Map Northstar's proposal-development process and identify measurable pain points
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 5: The AI Consultant's Role](../05-consultant-role/README.md) | Next: [Lecture 7: Assessing AI Opportunities](../07-assessing-ai-opportunities/README.md)

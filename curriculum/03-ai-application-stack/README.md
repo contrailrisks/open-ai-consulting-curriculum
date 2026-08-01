@@ -43,3 +43,7 @@ Create a logical architecture and data-flow diagram for an AI-assisted business 
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 2: How Language Models Work](../02-how-language-models-work/README.md) | Next: [Lecture 4: AI Risk, Security and Governance](../04-risk-security-governance/README.md)

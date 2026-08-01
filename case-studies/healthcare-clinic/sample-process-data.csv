@@ -1,0 +1,11 @@
+message_id,category,triage_hours,response_time_hours,escalation_count,resolved_correctly
+M-001,urgent-clinical,1.5,3.0,1,yes
+M-002,routine-clinical,4.0,26.0,0,yes
+M-003,prescription,2.0,18.0,0,yes
+M-004,administrative,0.5,4.0,0,yes
+M-005,urgent-clinical,3.5,5.0,2,no
+M-006,routine-clinical,5.5,30.0,0,yes
+M-007,administrative,1.0,6.0,0,yes
+M-008,urgent-clinical,0.8,2.0,1,yes
+M-009,prescription,3.0,20.0,0,no
+M-010,routine-clinical,6.0,34.0,0,yes

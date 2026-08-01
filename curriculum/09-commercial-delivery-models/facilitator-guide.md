@@ -23,12 +23,27 @@ business problem was understood.
 
 ## Facilitation guidance
 
-- Ask for evidence when learners make confident claims.
-- Reward simpler designs where they meet the outcome.
-- Challenge unbounded use of AI.
-- Ask who owns each decision and control.
-- Make uncertainty explicit.
-- Avoid turning the session into a product demonstration.
+Most groups will default to proposing fixed price because it feels like the most "professional"
+or client-friendly answer, without examining whether Northstar's data quality uncertainty makes
+that choice reckless. Ask directly: "you don't yet know how bad the proposal library's metadata
+is — who is paying for that discovery?" A group that has priced fixed-price delivery without
+separately pricing or explicitly assuming away the data-quality question has not engaged with
+the module.
+
+Watch for proposals that treat discovery as a free scoping call rather than a paid deliverable.
+This is a very common real-world habit and worth naming directly: ask what the client receives
+from discovery that they keep even if they walk away, and whether that's substantial enough to
+justify a fee.
+
+Groups often write change-control clauses that only anticipate the client asking for more scope.
+Introduce the vendor-change event inject at this point if you haven't already, and ask groups to
+check their own draft terms against it — most will find their change-control language is silent
+on a vendor-driven change, which is exactly the point.
+
+On handover, listen for whether groups notice the case's explicit statement that no business
+unit owns model evaluation after the pilot. This is easy to miss because it's phrased as a
+constraint, not a stakeholder complaint, and groups tend to skim constraints faster than
+stakeholder quotes.
 
 ## Common misconceptions to challenge
 
@@ -38,13 +53,23 @@ business problem was understood.
 
 ## Debrief questions
 
-- Which assumption had the greatest effect on the answer?
-- Which stakeholder was missing?
-- Which risk was initially overlooked?
-- Did the proposed solution become more or less complex after review?
-- What would prevent this work from being used in a real engagement?
+- Which commercial model did your group choose, and who does it put the data-quality risk on —
+  Northstar or you? A strong answer can state this explicitly; a weak answer hasn't thought
+  about it as a risk-allocation decision at all.
+- Did you price discovery separately from build? If not, what would change if you did?
+- Read your change-control clause aloud. Does it cover a vendor-side change, like the one in the
+  event inject, or only client-requested scope changes?
+- Who did you name as the owner of post-pilot model evaluation? If the answer is "nobody yet,"
+  is that acceptable to hand to a client, or does it need to be resolved before signature?
+- What assumption in your pricing, if wrong, would most damage your margin — and did you write
+  that assumption down anywhere the client would see it?
 
 ## Facilitator preparation
 
-Review the Northstar case, the relevant templates and one worked example before the
-session. Facilitators should disclose where their own experience is limited.
+Before the session, work through one quick numeric example of how a fixed-price estimate changes
+if the proportion of unusable proposal-library content turns out to be double what was assumed —
+having a concrete number ready makes the abstract point about unpriced risk land much faster
+than discussing it hypothetically. Reread the constraints and stakeholders files immediately
+before facilitating this module specifically, since the Finance Director's requirement for a
+conservative business case and the unresolved model-evaluation ownership are easy to forget
+under exercise time pressure and are the two constraints this module leans on most.

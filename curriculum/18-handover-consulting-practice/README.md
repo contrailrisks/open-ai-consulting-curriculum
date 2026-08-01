@@ -44,3 +44,7 @@ Present the full Northstar engagement to a mock steering committee and respond t
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 17: Production Operations](../17-production-operations/README.md)

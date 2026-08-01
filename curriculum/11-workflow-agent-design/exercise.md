@@ -2,8 +2,8 @@
 
 ## Scenario
 
-Use the Northstar Professional Services case unless your cohort has selected another
-approved case study.
+Use the [Northstar Professional Services case](../../case-studies/northstar-professional-services/README.md)
+unless your cohort has selected another approved case study.
 
 ## Task
 
@@ -22,7 +22,7 @@ Create an end-to-end workflow specification with explicit human, code and model 
 ## Deliverables
 
 - `AI-Workflow-Specification.md`
-- `Decision-Responsibility-Matrix.csv`
+- `Decision-Responsibility-Matrix.csv` (use the [RACI template](../../templates/operations/raci.csv) as a starting point)
 
 ## Review rubric
 

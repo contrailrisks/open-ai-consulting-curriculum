@@ -43,3 +43,7 @@ Conduct a pre-mortem and produce a reliability and control plan.
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 12: Building a Useful Prototype](../12-building-useful-prototype/README.md) | Next: [Lecture 14: AI Evaluation](../14-ai-evaluation/README.md)

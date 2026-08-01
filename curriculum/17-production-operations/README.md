@@ -44,3 +44,7 @@ Create the Northstar production runbook and readiness review.
 
 A learner should be able to explain the reasoning behind the output, identify uncertainty
 and state what additional evidence would be needed before using it in a real engagement.
+
+---
+
+[Course map](../../docs/course-map.md) | Previous: [Lecture 16: Adoption and Change](../16-adoption-change/README.md) | Next: [Lecture 18: Handover and Consulting Practice](../18-handover-consulting-practice/README.md)

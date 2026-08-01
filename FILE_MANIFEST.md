@@ -1,8 +1,8 @@
 # File Manifest
 
-Generated: 2026-07-31
+Generated: 2026-08-01
 
-Total files: 190
+Total files: 196
 
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `.github/ISSUE_TEMPLATE/case_study.md`
@@ -23,6 +23,12 @@ Total files: 190
 - `VERSION`
 - `case-studies/README.md`
 - `case-studies/healthcare-clinic/README.md`
+- `case-studies/healthcare-clinic/constraints.md`
+- `case-studies/healthcare-clinic/current-process.md`
+- `case-studies/healthcare-clinic/data-inventory.md`
+- `case-studies/healthcare-clinic/event-injects.md`
+- `case-studies/healthcare-clinic/sample-process-data.csv`
+- `case-studies/healthcare-clinic/stakeholders.md`
 - `case-studies/manufacturing-company/README.md`
 - `case-studies/northstar-professional-services/README.md`
 - `case-studies/northstar-professional-services/constraints.md`
