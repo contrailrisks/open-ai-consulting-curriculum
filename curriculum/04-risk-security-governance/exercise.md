@@ -22,7 +22,7 @@ Produce a preliminary risk register and permitted-use statement for the Northsta
 ## Deliverables
 
 - `AI-Risk-Register.csv` (use the [AI Risk Register template](../../templates/risk/ai-risk-register.csv) as a starting point)
-- `Permitted-Use-Statement.md`
+- `Permitted-Use-Statement.md` (use the [Permitted Use Statement template](../../templates/governance/permitted-use-statement.md) as a starting point)
 
 ## Review rubric
 

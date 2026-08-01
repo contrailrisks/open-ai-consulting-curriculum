@@ -21,7 +21,7 @@ Design the same task as a prompt-only workflow, a retrieval-supported workflow a
 
 ## Deliverables
 
-- `LLM-Interaction-Patterns.md`
+- `LLM-Interaction-Patterns.md` (use the [LLM Interaction Patterns template](../../templates/architecture/llm-interaction-patterns.md) as a starting point)
 
 ## Review rubric
 

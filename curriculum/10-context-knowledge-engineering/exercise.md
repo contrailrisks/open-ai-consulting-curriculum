@@ -21,7 +21,7 @@ Design the knowledge and context architecture for an internal Northstar assistan
 
 ## Deliverables
 
-- `Knowledge-and-Context-Design.md`
+- `Knowledge-and-Context-Design.md` (use the [Knowledge and Context Design template](../../templates/architecture/knowledge-and-context-design.md) as a starting point)
 - `Data-Source-Register.csv` (use the [Data Source Register template](../../templates/architecture/data-source-register.csv) as a starting point)
 
 ## Review rubric

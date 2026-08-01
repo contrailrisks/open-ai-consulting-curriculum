@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.1 - 2026-08-01
+
+- Added 12 templates that were referenced by exercises but did not previously exist
+  (AI System Classification, LLM Interaction Patterns, Data Flow Notes, Permitted Use
+  Statement, Scope and Assumptions, Knowledge and Context Design, AI Workflow
+  Specification, Prototype README, Known Limitations, Reliability and Control Plan,
+  Failure Mode Register, Training Outline)
+- Linked the new templates from the corresponding module exercises
+- Updated the templates index with two new categories (Classification, Prototype)
+
 ## 0.2.0 - 2026-08-01
 
 - Rewrote lecture notes and facilitator guides across all 18 modules to remove

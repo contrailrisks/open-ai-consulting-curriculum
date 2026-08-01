@@ -21,9 +21,9 @@ Build a small prototype for one Northstar workflow using code or low-code tools.
 
 ## Deliverables
 
-- `prototype/`
-- `Prototype-README.md`
-- `Known-Limitations.md`
+- `prototype/` (working code or low-code build)
+- `Prototype-README.md` (use the [Prototype README template](../../templates/prototype/prototype-readme.md) as a starting point)
+- `Known-Limitations.md` (use the [Known Limitations template](../../templates/prototype/known-limitations.md) as a starting point)
 
 ## Review rubric
 

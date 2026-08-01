@@ -21,8 +21,8 @@ Create a logical architecture and data-flow diagram for an AI-assisted business 
 
 ## Deliverables
 
-- `AI-Application-Architecture.drawio`
-- `Data-Flow-Notes.md`
+- `AI-Application-Architecture.drawio` (or an equivalent diagram produced in any diagramming tool)
+- `Data-Flow-Notes.md` (use the [Data Flow Notes template](../../templates/architecture/data-flow-notes.md) as a starting point)
 
 ## Review rubric
 

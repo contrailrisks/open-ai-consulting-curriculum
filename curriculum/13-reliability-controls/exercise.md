@@ -21,8 +21,8 @@ Conduct a pre-mortem and produce a reliability and control plan.
 
 ## Deliverables
 
-- `Reliability-and-Control-Plan.md`
-- `Failure-Mode-Register.csv`
+- `Reliability-and-Control-Plan.md` (use the [Reliability and Control Plan template](../../templates/risk/reliability-and-control-plan.md) as a starting point)
+- `Failure-Mode-Register.csv` (use the [Failure Mode Register template](../../templates/risk/failure-mode-register.csv) as a starting point)
 
 ## Review rubric
 

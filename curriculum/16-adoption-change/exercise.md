@@ -22,7 +22,7 @@ Create a stakeholder-specific adoption and communication plan.
 ## Deliverables
 
 - `AI-Adoption-Plan.md` (use the [AI Adoption Plan template](../../templates/adoption/ai-adoption-plan.md) as a starting point)
-- `Training-Outline.md`
+- `Training-Outline.md` (use the [Training Outline template](../../templates/adoption/training-outline.md) as a starting point)
 - `Adoption-Metrics.csv` (use the [Adoption Metrics template](../../templates/adoption/adoption-metrics.csv) as a starting point)
 
 ## Review rubric

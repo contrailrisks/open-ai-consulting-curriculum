@@ -2,7 +2,7 @@
 
 Generated: 2026-08-01
 
-Total files: 196
+Total files: 208
 
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `.github/ISSUE_TEMPLATE/case_study.md`
@@ -170,21 +170,29 @@ Total files: 196
 - `templates/README.md`
 - `templates/adoption/adoption-metrics.csv`
 - `templates/adoption/ai-adoption-plan.md`
+- `templates/adoption/training-outline.md`
 - `templates/architecture/architecture-decision-record.md`
+- `templates/architecture/ai-workflow-specification.md`
+- `templates/architecture/data-flow-notes.md`
 - `templates/architecture/data-source-register.csv`
+- `templates/architecture/knowledge-and-context-design.md`
+- `templates/architecture/llm-interaction-patterns.md`
 - `templates/architecture/model-card.md`
+- `templates/classification/ai-system-classification.md`
 - `templates/discovery/assumption-log.csv`
 - `templates/discovery/discovery-call-guide.md`
 - `templates/economics/ai-business-case.csv`
 - `templates/economics/executive-business-case.md`
 - `templates/engagement/acceptance-criteria.csv`
 - `templates/engagement/project-charter.md`
+- `templates/engagement/scope-and-assumptions.md`
 - `templates/engagement/statement-of-work.md`
 - `templates/evaluation/evaluation-dataset.csv`
 - `templates/evaluation/evaluation-plan.md`
 - `templates/evaluation/evaluation-results.csv`
 - `templates/governance/ai-system-inventory.csv`
 - `templates/governance/human-oversight-design.md`
+- `templates/governance/permitted-use-statement.md`
 - `templates/handover/executive-readout.md`
 - `templates/handover/handover-pack.md`
 - `templates/handover/lessons-learned.md`
@@ -197,6 +205,10 @@ Total files: 196
 - `templates/opportunity-assessment/opportunity-recommendation.md`
 - `templates/process/process-inventory.csv`
 - `templates/process/process-map-guide.md`
+- `templates/prototype/known-limitations.md`
+- `templates/prototype/prototype-readme.md`
 - `templates/risk/ai-risk-register.csv`
+- `templates/risk/failure-mode-register.csv`
+- `templates/risk/reliability-and-control-plan.md`
 - `templates/risk/threat-model.md`
 - `templates/vendor/vendor-assessment.md`

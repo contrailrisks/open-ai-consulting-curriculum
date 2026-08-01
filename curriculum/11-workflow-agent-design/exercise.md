@@ -21,7 +21,7 @@ Create an end-to-end workflow specification with explicit human, code and model 
 
 ## Deliverables
 
-- `AI-Workflow-Specification.md`
+- `AI-Workflow-Specification.md` (use the [AI Workflow Specification template](../../templates/architecture/ai-workflow-specification.md) as a starting point)
 - `Decision-Responsibility-Matrix.csv` (use the [RACI template](../../templates/operations/raci.csv) as a starting point)
 
 ## Review rubric

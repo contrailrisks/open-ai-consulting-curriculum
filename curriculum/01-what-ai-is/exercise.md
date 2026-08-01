@@ -21,7 +21,7 @@ Classify twenty proposed business solutions by technical approach and justify ea
 
 ## Deliverables
 
-- `AI-System-Classification.md`
+- `AI-System-Classification.md` (use the [AI System Classification template](../../templates/classification/ai-system-classification.md) as a starting point)
 
 ## Review rubric
 

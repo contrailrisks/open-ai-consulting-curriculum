@@ -23,7 +23,7 @@ Create a project charter for one selected Northstar opportunity.
 
 - `Project-Charter.md` (use the [Project Charter template](../../templates/engagement/project-charter.md) as a starting point)
 - `Acceptance-Criteria.csv` (use the [Acceptance Criteria template](../../templates/engagement/acceptance-criteria.csv) as a starting point)
-- `Scope-and-Assumptions.md`
+- `Scope-and-Assumptions.md` (use the [Scope and Assumptions template](../../templates/engagement/scope-and-assumptions.md) as a starting point)
 
 ## Review rubric
 
