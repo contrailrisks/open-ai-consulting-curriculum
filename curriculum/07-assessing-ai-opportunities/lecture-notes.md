@@ -8,7 +8,26 @@ This lecture uses the Northstar Professional Services case. The objective is not
 a perfect document on the first attempt. The objective is to make assumptions, decisions
 and trade-offs visible enough for another person to challenge them.
 
-## Opportunity generation
+## The four-move opportunity read
+
+This module teaches one repeatable sequence for turning a vague request into a defensible
+recommendation. Run it in order; skipping a move is the most common cause of a weak
+recommendation.
+
+1. **Reframe** — restate the client's request as a named business problem, with no mention of
+   AI, and generate at least three candidate interventions before favouring any of them.
+2. **Test fit** — check suitability (could a model plausibly do this well?) and readiness (can
+   the organisation deliver it safely right now?) separately. They pull apart more often than
+   they align.
+3. **Weigh** — score value against feasibility, delivery risk and regulatory burden, and make
+   the weighting itself visible so disagreement can be discussed rather than hidden in a single
+   number.
+4. **Recommend** — sort every candidate into one of five categories: act now, investigate,
+   improve the process first, use conventional automation, or do not pursue.
+
+The sections below walk through each move in order.
+
+## Move 1: Reframe (opportunity generation)
 
 Begin with process problems and desired outcomes, then consider multiple interventions.
 A common mistake is to start from a technology ("we should use an AI assistant") rather
@@ -23,7 +42,9 @@ assistant, or simply retiring duplicate templates. Only some of these involve a 
 Naming the non-AI alternatives is what makes the eventual AI recommendation credible rather
 than assumed.
 
-## Suitability
+## Move 2: Test fit (suitability and readiness)
+
+### Suitability
 
 AI is more suitable where useful patterns exist, inputs can be represented, uncertainty is
 manageable and human review is possible where needed. Suitability is a spectrum, not a gate.
@@ -32,7 +53,7 @@ autonomy (sending the result to a client without review). Keeping these two ques
 — "can a model do part of this well?" and "can it be trusted to do all of it unsupervised?" —
 avoids collapsing feasibility and governance into a single yes/no judgement.
 
-## Readiness
+### Readiness
 
 Data, ownership, process stability, integration and adoption readiness influence delivery
 risk, independently of whether the underlying task is technically suitable for AI. A highly
@@ -41,7 +62,9 @@ resist the tool is a high-risk engagement even though the model would technicall
 readiness does not necessarily mean "do not pursue" — it often means "the first phase of work
 is readiness, not the AI system itself."
 
-## Regulatory risk as a factor in the assessment
+## Move 3: Weigh (value, risk and regulatory burden)
+
+### Regulatory risk as a factor in the assessment
 
 Feasibility and value are not the only variables. The regulatory classification of a use case
 affects its commercial attractiveness independently of how well it would work technically. A
@@ -53,7 +76,7 @@ regulated category and the other does not. This does not disqualify high-risk us
 means the compliance burden belongs in the same prioritisation conversation as value and
 readiness, not treated as a separate legal problem to solve after the business case is agreed.
 
-## Prioritisation
+### Prioritisation
 
 A score supports discussion but does not replace judgement. Weighting should reflect the
 organisation's context: a company chasing visible short-term progress will weight time-to-value
@@ -61,7 +84,7 @@ differently from one absorbing a compliance finding. Scoring frameworks are usef
 structuring disagreement — making explicit that two people rank an opportunity differently
 because they weight risk differently, not because one of them is wrong.
 
-## Recommendation categories
+## Move 4: Recommend
 
 Useful categories include act now, investigate, improve the process first, use conventional
 automation and do not pursue. "Improve the process first" and "use conventional automation" are
@@ -124,9 +147,10 @@ happens.
 
 ## Summary
 
-Opportunity assessment separates three questions that are often collapsed into one: is this
-task a good technical fit for AI, is the organisation ready to deliver it safely, and is it
-commercially and strategically worth doing given its risk profile. A scoring framework helps
-structure the comparison between candidate interventions, but it does not replace the judgement
-of naming assumptions, flagging what is unknown and being willing to recommend against AI when
-a simpler intervention would meet the same outcome.
+The four-move opportunity read — reframe, test fit, weigh, recommend — separates three
+questions that are often collapsed into one: is this task a good technical fit for AI, is the
+organisation ready to deliver it safely, and is it commercially and strategically worth doing
+given its risk profile. A scoring framework helps structure the comparison between candidate
+interventions, but it does not replace the judgement of naming assumptions, flagging what is
+unknown and being willing to recommend against AI when a simpler intervention would meet the
+same outcome.

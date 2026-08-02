@@ -2,7 +2,8 @@
 
 ## Session goal
 
-Prioritise opportunities using value, feasibility, risk and readiness.
+Prioritise opportunities using value, feasibility, risk and readiness, applying the four-move
+opportunity read (reframe, test fit, weigh, recommend).
 
 ## Suggested agenda
 

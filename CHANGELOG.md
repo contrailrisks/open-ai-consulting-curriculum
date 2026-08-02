@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.2 - 2026-08-02
+
+- Named and structured the four-move opportunity assessment method (reframe, test fit, weigh,
+  recommend) in module 07, referenced consistently across its README, exercise and
+  facilitator guide
+- Added suggested phrasing for common discovery-call moments to the Discovery Call Guide
+  template
+
 ## 0.2.1 - 2026-08-01
 
 - Added 12 templates that were referenced by exercises but did not previously exist

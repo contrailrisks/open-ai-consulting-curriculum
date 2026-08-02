@@ -4,13 +4,17 @@
 
 ## Purpose
 
-Prioritise opportunities using value, feasibility, risk and readiness.
+Prioritise opportunities using value, feasibility, risk and readiness, using a repeatable
+four-move method: reframe, test fit, weigh, recommend.
 
 ## Learning objectives
 
-- Generate multiple intervention options.
-- Compare AI with process improvement and conventional automation.
-- Score opportunities transparently.
+- Reframe a stated request as a named business problem and generate multiple intervention
+  options.
+- Test suitability and readiness separately, and compare AI with process improvement and
+  conventional automation.
+- Weigh value against feasibility, delivery risk and regulatory burden, and score opportunities
+  transparently.
 - Recommend what to pursue, defer or reject.
 
 ## Recommended preparation
