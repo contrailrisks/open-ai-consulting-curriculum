@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0 - 2026-08-27
+
+- Added the Open AI Consulting Body of Knowledge (`docs/body-of-knowledge/`): six knowledge
+  areas covering AI Foundations, Problem Discovery and Opportunity Assessment, Engagement
+  Design, Architecture and Solution Design, Evaluation and Economics, and Delivery and
+  Sustainment, each with topic definitions, two-tier (Foundation/Practitioner) competency
+  statements, common pitfalls, and a curriculum crosswalk
+- Linked the Body of Knowledge from the root README and the course map
+
 ## 0.2.2 - 2026-08-02
 
 - Named and structured the four-move opportunity assessment method (reframe, test fit, weigh,

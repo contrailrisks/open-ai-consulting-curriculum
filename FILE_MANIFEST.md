@@ -1,8 +1,8 @@
 # File Manifest
 
-Generated: 2026-08-01
+Generated: 2026-08-27
 
-Total files: 208
+Total files: 215
 
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `.github/ISSUE_TEMPLATE/case_study.md`
@@ -147,6 +147,13 @@ Total files: 208
 - `curriculum/18-handover-consulting-practice/further-reading.md`
 - `curriculum/18-handover-consulting-practice/lecture-notes.md`
 - `curriculum/18-handover-consulting-practice/slides.md`
+- `docs/body-of-knowledge/README.md`
+- `docs/body-of-knowledge/01-ai-foundations.md`
+- `docs/body-of-knowledge/02-problem-discovery-and-opportunity-assessment.md`
+- `docs/body-of-knowledge/03-engagement-design.md`
+- `docs/body-of-knowledge/04-architecture-and-solution-design.md`
+- `docs/body-of-knowledge/05-evaluation-and-economics.md`
+- `docs/body-of-knowledge/06-delivery-and-sustainment.md`
 - `docs/course-map.md`
 - `docs/teaching-philosophy.md`
 - `examples/README.md`

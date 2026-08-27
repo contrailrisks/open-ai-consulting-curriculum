@@ -87,6 +87,14 @@ rfcs/             Proposals for significant curriculum changes
 5. Compare your outputs with the examples, but do not copy them mechanically.
 6. Request peer review from another learner or practitioner.
 
+## Body of Knowledge
+
+The curriculum teaches the practice defined normatively in the
+[Open AI Consulting Body of Knowledge](docs/body-of-knowledge/README.md) — six knowledge areas,
+each broken into topics with definitions, required concepts and two-tier competency statements,
+independent of any teaching sequence. Use it to check coverage, define role expectations, or
+compare this project's scope against other consulting practice frameworks.
+
 ## Contributing
 
 Contributions are welcome. Start with [`CONTRIBUTING.md`](CONTRIBUTING.md) and use an

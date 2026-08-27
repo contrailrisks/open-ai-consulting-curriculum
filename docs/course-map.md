@@ -1,5 +1,10 @@
 # Course Map
 
+This curriculum teaches the material defined normatively in the
+[Body of Knowledge](body-of-knowledge/README.md). The parts below correspond directly to the
+BoK's six knowledge areas — see the [curriculum crosswalk](body-of-knowledge/README.md#curriculum-crosswalk)
+for the exact module-to-knowledge-area mapping.
+
 ## Part I - Understanding AI
 
 1. What AI Is
