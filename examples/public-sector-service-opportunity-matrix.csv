@@ -1,0 +1,6 @@
+opportunity_id,problem,desired_outcome,business_value_1_5,process_fit_1_5,data_readiness_1_5,technical_feasibility_1_5,risk_1_5_high,adoption_complexity_1_5_high,time_to_value_1_5,recommendation,notes
+O-001,Initial request categorisation is frequently wrong,Reduce misclassification and re-routing delay,4,4,3,4,3,3,4,investigate now,Start with general information and complaint categories only
+O-002,General information responses are slow and inconsistent,Faster first reply with consistent policy references,4,4,3,4,2,3,4,investigate now,Draft-only with mandatory caseworker review
+O-003,Benefit and licensing decisions lack a clear documented reasoning trail,Support appeal and FOI response with clear documentation,5,2,2,3,5,4,2,do not automate now,Entitlement decisions excluded until appeal path and fairness evidence exist
+O-004,Demographic and equity monitoring data is incomplete,Improve equity monitoring data quality,3,2,2,3,2,3,3,use conventional workflow,Better form design and completion incentives are simpler than AI
+O-005,Caseworkers cannot see related prior contact across channels,"Link related requests across web, phone and in-person channels",4,3,2,4,3,3,3,after data work,Requires linking case-management records before automation adds value

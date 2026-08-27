@@ -7,10 +7,12 @@ information.
 
 - [`northstar-professional-services`](northstar-professional-services/README.md) - complete running case
 - [`healthcare-clinic`](healthcare-clinic/README.md) - complete standalone case
-- [`regional-bank`](regional-bank/README.md) - short extension brief
-- [`manufacturing-company`](manufacturing-company/README.md) - short extension brief
-- [`public-sector-service`](public-sector-service/README.md) - short extension brief
+- [`public-sector-service`](public-sector-service/README.md) - complete standalone case
+- [`manufacturing-company`](manufacturing-company/README.md) - complete standalone case
+- [`regional-bank`](regional-bank/README.md) - complete standalone case
 
-`regional-bank`, `manufacturing-company` and `public-sector-service` intentionally provide
-less detail. Contributors can expand them through an RFC, following the depth established
-by `northstar-professional-services` and `healthcare-clinic`.
+All five cases include a full case pack (business context, constraints, stakeholders, current
+process, data inventory, facilitator event injects and a small sample dataset), and
+[`examples/`](../examples/README.md) has a set of worked deliverables for each one. Contributors
+can propose additional cases through an RFC, following the depth established by the cases
+above.

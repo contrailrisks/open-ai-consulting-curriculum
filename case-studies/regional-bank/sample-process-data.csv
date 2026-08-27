@@ -1,0 +1,11 @@
+query_id,query_type,resolution_time_minutes,escalation_count,accuracy_flag
+Q-001,fee-waiver,6.5,0,correct
+Q-002,account-eligibility,12.0,1,correct
+Q-003,rate-inquiry,4.0,0,incorrect
+Q-004,overdraft-policy,9.5,1,correct
+Q-005,product-terms,3.0,0,correct
+Q-006,fee-waiver,14.5,2,incorrect
+Q-007,account-eligibility,7.0,0,correct
+Q-008,rate-inquiry,5.5,1,correct
+Q-009,overdraft-policy,11.0,0,incorrect
+Q-010,product-terms,4.5,0,correct

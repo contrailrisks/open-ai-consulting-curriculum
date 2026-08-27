@@ -1,0 +1,11 @@
+request_id,category,response_time_days,escalation_count,appeal_filed
+R-001,housing-benefit,18,1,no
+R-002,general-information,4,0,no
+R-003,licensing,22,2,yes
+R-004,complaint,15,1,no
+R-005,housing-benefit,25,2,yes
+R-006,general-information,6,0,no
+R-007,licensing,12,0,no
+R-008,housing-benefit,20,1,no
+R-009,complaint,9,0,no
+R-010,licensing,27,3,yes

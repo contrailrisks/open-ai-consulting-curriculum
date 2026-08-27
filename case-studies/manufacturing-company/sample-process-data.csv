@@ -1,0 +1,11 @@
+ticket_id,equipment_type,triage_hours,resolution_hours,escalation_count,downtime_minutes
+T-001,CNC mill,0.8,2.5,0,140
+T-002,Stamping press,1.5,4.0,1,255
+T-003,Conveyor,0.3,1.0,0,60
+T-004,Robotic welder,2.0,5.5,2,330
+T-005,CNC mill,0.5,1.5,0,95
+T-006,Stamping press,3.0,6.0,2,410
+T-007,Assembly fixture,0.4,1.2,0,70
+T-008,Conveyor,1.0,2.0,1,150
+T-009,Robotic welder,1.2,3.0,0,190
+T-010,Stamping press,2.5,5.0,1,300

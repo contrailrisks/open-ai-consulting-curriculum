@@ -2,7 +2,7 @@
 
 Generated: 2026-08-27
 
-Total files: 215
+Total files: 253
 
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `.github/ISSUE_TEMPLATE/case_study.md`
@@ -30,6 +30,12 @@ Total files: 215
 - `case-studies/healthcare-clinic/sample-process-data.csv`
 - `case-studies/healthcare-clinic/stakeholders.md`
 - `case-studies/manufacturing-company/README.md`
+- `case-studies/manufacturing-company/constraints.md`
+- `case-studies/manufacturing-company/current-process.md`
+- `case-studies/manufacturing-company/data-inventory.md`
+- `case-studies/manufacturing-company/event-injects.md`
+- `case-studies/manufacturing-company/sample-process-data.csv`
+- `case-studies/manufacturing-company/stakeholders.md`
 - `case-studies/northstar-professional-services/README.md`
 - `case-studies/northstar-professional-services/constraints.md`
 - `case-studies/northstar-professional-services/current-process.md`
@@ -38,7 +44,19 @@ Total files: 215
 - `case-studies/northstar-professional-services/sample-process-data.csv`
 - `case-studies/northstar-professional-services/stakeholders.md`
 - `case-studies/public-sector-service/README.md`
+- `case-studies/public-sector-service/constraints.md`
+- `case-studies/public-sector-service/current-process.md`
+- `case-studies/public-sector-service/data-inventory.md`
+- `case-studies/public-sector-service/event-injects.md`
+- `case-studies/public-sector-service/sample-process-data.csv`
+- `case-studies/public-sector-service/stakeholders.md`
 - `case-studies/regional-bank/README.md`
+- `case-studies/regional-bank/constraints.md`
+- `case-studies/regional-bank/current-process.md`
+- `case-studies/regional-bank/data-inventory.md`
+- `case-studies/regional-bank/event-injects.md`
+- `case-studies/regional-bank/sample-process-data.csv`
+- `case-studies/regional-bank/stakeholders.md`
 - `curriculum/01-what-ai-is/README.md`
 - `curriculum/01-what-ai-is/exercise.md`
 - `curriculum/01-what-ai-is/facilitator-guide.md`
@@ -157,11 +175,31 @@ Total files: 215
 - `docs/course-map.md`
 - `docs/teaching-philosophy.md`
 - `examples/README.md`
+- `examples/healthcare-clinic-architecture-decision-record.md`
+- `examples/healthcare-clinic-business-case.md`
+- `examples/healthcare-clinic-evaluation-plan.md`
+- `examples/healthcare-clinic-opportunity-matrix.csv`
+- `examples/healthcare-clinic-risk-register.csv`
+- `examples/manufacturing-company-architecture-decision-record.md`
+- `examples/manufacturing-company-business-case.md`
+- `examples/manufacturing-company-evaluation-plan.md`
+- `examples/manufacturing-company-opportunity-matrix.csv`
+- `examples/manufacturing-company-risk-register.csv`
 - `examples/northstar-architecture-decision-record.md`
 - `examples/northstar-business-case.md`
 - `examples/northstar-evaluation-plan.md`
 - `examples/northstar-opportunity-matrix.csv`
 - `examples/northstar-risk-register.csv`
+- `examples/public-sector-service-architecture-decision-record.md`
+- `examples/public-sector-service-business-case.md`
+- `examples/public-sector-service-evaluation-plan.md`
+- `examples/public-sector-service-opportunity-matrix.csv`
+- `examples/public-sector-service-risk-register.csv`
+- `examples/regional-bank-architecture-decision-record.md`
+- `examples/regional-bank-business-case.md`
+- `examples/regional-bank-evaluation-plan.md`
+- `examples/regional-bank-opportunity-matrix.csv`
+- `examples/regional-bank-risk-register.csv`
 - `labs/01-structured-output/README.md`
 - `labs/01-structured-output/main.py`
 - `labs/02-simple-retrieval/README.md`

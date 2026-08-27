@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0 - 2026-08-27
+
+- Built out `regional-bank`, `manufacturing-company` and `public-sector-service` case studies
+  to the same depth as Northstar and Healthcare Clinic (business context, constraints,
+  stakeholders, current process, data inventory, event injects, sample dataset) — all five
+  case studies are now complete standalone cases
+- Added five worked examples (business case, opportunity matrix, architecture decision
+  record, evaluation plan, risk register) for each of the four non-Northstar cases, so every
+  case study now has a full set of solved deliverables under `examples/`
+- Rewrote `examples/README.md` and `case-studies/README.md` to index the expanded set
+
 ## 0.3.0 - 2026-08-27
 
 - Added the Open AI Consulting Body of Knowledge (`docs/body-of-knowledge/`): six knowledge
