@@ -2,7 +2,7 @@
 
 Generated: 2026-08-27
 
-Total files: 253
+Total files: 254
 
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `.github/ISSUE_TEMPLATE/case_study.md`
@@ -172,6 +172,7 @@ Total files: 253
 - `docs/body-of-knowledge/04-architecture-and-solution-design.md`
 - `docs/body-of-knowledge/05-evaluation-and-economics.md`
 - `docs/body-of-knowledge/06-delivery-and-sustainment.md`
+- `docs/body-of-knowledge/togaf-alignment.md`
 - `docs/course-map.md`
 - `docs/teaching-philosophy.md`
 - `examples/README.md`

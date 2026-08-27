@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.1 - 2026-08-27
+
+- Added `docs/body-of-knowledge/togaf-alignment.md`, proposing how the six BoK knowledge
+  areas relate to the TOGAF Architecture Development Method, positioned as complementary
+  rather than competing, following the precedent of IT4IT, ArchiMate and the Digital
+  Practitioner Body of Knowledge
+- Linked the alignment document from the BoK README
+
 ## 0.4.0 - 2026-08-27
 
 - Built out `regional-bank`, `manufacturing-company` and `public-sector-service` case studies

@@ -65,6 +65,13 @@ experienced software architect's competence against KA4 alone without requiring 
 Each knowledge area document also includes a topic-level curriculum mapping table pointing to
 the specific module and templates that develop that topic.
 
+## Alignment with other frameworks
+
+[TOGAF alignment](togaf-alignment.md) proposes how this BoK's six knowledge areas relate to
+the TOGAF Architecture Development Method, positioned as complementary rather than competing —
+following the same pattern The Open Group already uses for IT4IT, ArchiMate and the Digital
+Practitioner Body of Knowledge.
+
 ## Terminology
 
 Knowledge area documents use terms as defined in the project [glossary](../../references/glossary.md).
