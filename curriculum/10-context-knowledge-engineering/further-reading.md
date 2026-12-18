@@ -10,6 +10,13 @@ Use current, authoritative and primary sources where practical.
 - **NIST AI 600-1, "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile" (NIST, 2024).** https://www.nist.gov/itl/ai-risk-management-framework — a government-produced catalogue of generative AI risks (including confabulation and data privacy) and mitigation actions; relevant to how source authority, provenance and staleness should be handled when designing an information environment.
 - **Model Context Protocol specification (Anthropic and contributors).** https://modelcontextprotocol.io/ — the open specification for how models connect to external data and tools; relevant to how retrieval and knowledge sources are exposed to a model in a structured, permissioned way. The spec is still evolving, so check the version date.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [Cursor support bot](../../references/real-world-incidents.md#cursor-support-bot)
+- [EchoLeak prompt injection](../../references/real-world-incidents.md#echoleak-prompt-injection)
+
 ## Suggested source types
 
 - Official model and platform documentation

@@ -53,6 +53,50 @@ cases actually fail: not at the forecasting stage, but because nobody re-measure
 so the forecast is never checked against what happened and stands uncorrected in every future
 business case.
 
+## Evidence from practice
+
+The arguments above are not only theory. Measured studies and public cases point the same way,
+and a consultant should know them well enough to use them with a sceptical sponsor. Cite the
+version and design of each study, because several have been revised.
+
+**Perceived productivity is not measured productivity.** In a randomised controlled trial by
+METR, sixteen experienced open-source developers worked on 246 real issues in their own
+repositories, with AI tools randomly allowed or not. With AI allowed they took 19% longer, yet
+afterwards they believed AI had made them about 20% faster ([METR, July 2025](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)).
+The sample is small, the tools were early-2025 versions, and METR itself has marked the result
+as out of date after later follow-up work found faster outcomes with newer tools. The durable
+lesson is about measurement, not about AI: self-reported time savings are not evidence.
+
+**Gains are real, uneven, and depend on the task.** In a staggered roll-out of an AI assistant
+to more than 5,000 customer-support agents, issues resolved per hour rose by 15% on average and
+by about 30% for less experienced workers, with little gain for the most experienced
+(Brynjolfsson, Li and Raymond, *Generative AI at Work*, Quarterly Journal of Economics, 2025; the
+2023 working paper reports 14% and 34%). In a pre-registered experiment with 758 BCG consultants,
+those using GPT-4 on tasks inside the model's capabilities completed 12.2% more tasks, 25.1%
+faster, at more than 40% higher quality, but on a task outside its capabilities they were 19
+percentage points less likely to reach a correct answer (Dell'Acqua et al., *Navigating the
+Jagged Technological Frontier*, HBS working paper 24-013, 2023; the published version reports
+the last figure as 19%). The same tool can raise and lower quality in one organisation, so a
+business case must say which tasks it covers.
+
+**Savings and quality are separate measurements.** In February 2024 Klarna reported that its AI
+assistant handled two-thirds of customer-service chats in its first month, doing the equivalent
+work of 700 full-time agents and cutting resolution time from 11 minutes to under 2, with an
+estimated US$40 million profit improvement ([Klarna press release](https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/),
+company-reported, unaudited). In May 2025 its chief executive said cost had been "a too
+predominant evaluation factor" and that the result was lower quality, and the company began
+recruiting human agents again alongside the AI (reported from a Bloomberg interview). A business
+case that tracks only cost will report success until the quality problem arrives.
+
+**Pilots rarely reach scale.** In McKinsey's *State of AI in 2025* survey, no more than 10% of
+respondents in any single business function said their organisation was scaling AI agents
+([McKinsey, 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025);
+self-reported, and a 2026 edition shows higher figures). MIT NANDA's *The GenAI Divide* (2025)
+reported that 95% of organisations were getting zero return from generative AI, but its sample
+was small and non-random and its definition of success has been criticised; treat it as an
+indicative signal, not a measured failure rate. Quoting it uncritically to a client is exactly
+the kind of unsupported number this module warns against.
+
 ## Applying the ideas to Northstar
 
 Event inject 5 is the central worked example for this module: human review time increases

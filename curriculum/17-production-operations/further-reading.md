@@ -10,6 +10,14 @@ Use current, authoritative and primary sources where practical.
 - **"Hidden Technical Debt in Machine Learning Systems" (D. Sculley et al., Google, NeurIPS 2015).** https://papers.neurips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf — a peer-reviewed paper on why ML systems accumulate maintenance burden differently from traditional software (data dependencies, feedback loops, configuration debt); directly relevant to planning for model, prompt, data and vendor change over time.
 - **"Rules of Machine Learning: Best Practices for ML Engineering" (Martin Zinkevich, Google).** https://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf — later sections cover monitoring, staleness and slow feedback loops in production ML systems; predates generative AI, so read for the operational principles rather than the specific tooling.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [New York City MyCity chatbot](../../references/real-world-incidents.md#new-york-city-mycity-chatbot)
+- [McHire hiring platform](../../references/real-world-incidents.md#mchire-hiring-platform)
+- [GPT-4o sycophancy rollback](../../references/real-world-incidents.md#gpt-4o-sycophancy-rollback)
+
 ## Suggested source types
 
 - Official model and platform documentation

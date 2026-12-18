@@ -1,8 +1,8 @@
 # File Manifest
 
-Generated: 2026-08-27
+Generated: 2026-12-18
 
-Total files: 254
+Total files: 255
 
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `.github/ISSUE_TEMPLATE/case_study.md`
@@ -210,6 +210,7 @@ Total files: 254
 - `labs/README.md`
 - `references/books-papers-and-courses.md`
 - `references/glossary.md`
+- `references/real-world-incidents.md`
 - `references/source-quality-checklist.md`
 - `references/standards-and-guidance-map.md`
 - `rfcs/0000-template.md`

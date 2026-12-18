@@ -31,6 +31,17 @@ Use current, authoritative and primary sources where practical.
   clients want a formal, auditable governance structure. The full standard text is paid; the
   ISO overview page is free.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [Air Canada chatbot](../../references/real-world-incidents.md#air-canada-chatbot)
+- [New York City MyCity chatbot](../../references/real-world-incidents.md#new-york-city-mycity-chatbot)
+- [EchoLeak prompt injection](../../references/real-world-incidents.md#echoleak-prompt-injection)
+- [McHire hiring platform](../../references/real-world-incidents.md#mchire-hiring-platform)
+- [iTutorGroup age discrimination](../../references/real-world-incidents.md#itutorgroup-age-discrimination)
+- [Arup deepfake fraud](../../references/real-world-incidents.md#arup-deepfake-fraud)
+
 ## Suggested source types
 
 - Official model and platform documentation

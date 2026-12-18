@@ -10,6 +10,14 @@ Use current, authoritative and primary sources where practical.
 - **"Evaluating and Debugging Generative AI" (DeepLearning.AI, with Weights & Biases).** https://www.deeplearning.ai/short-courses/evaluating-debugging-generative-ai/ — a short practitioner course on systematically tracking and evaluating model iterations; useful for the module's emphasis on using evaluation results to guide iteration rather than as a one-off gate. Course content and tooling may change as the platform updates.
 - **OWASP Top 10 for LLM Applications (2025 edition).** https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/ — useful as a checklist of failure categories an evaluation dataset should deliberately probe for (e.g. sensitive information disclosure, misinformation), not just the happy path; check for a newer edition before citing specific items.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [New York City MyCity chatbot](../../references/real-world-incidents.md#new-york-city-mycity-chatbot)
+- [Name bias in resume screening](../../references/real-world-incidents.md#name-bias-in-resume-screening)
+- [GPT-4o sycophancy rollback](../../references/real-world-incidents.md#gpt-4o-sycophancy-rollback)
+
 ## Suggested source types
 
 - Official model and platform documentation

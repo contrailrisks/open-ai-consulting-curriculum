@@ -10,6 +10,13 @@ Use current, authoritative and primary sources where practical.
 - **OWASP Top 10 for LLM Applications (2025 edition).** https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/ — includes "Excessive Agency" and "Improper Output Handling," both squarely about workflow and agent design boundaries; check for a newer edition before citing specific rankings.
 - **Thoughtworks Technology Radar, Volume 33 (November 2025).** https://www.thoughtworks.com/about-us/news/2025/thoughtworks-tech-radar-33-rapid-ai — a practitioner-sourced snapshot of agentic system and protocol trends (including MCP adoption); useful for triangulating what is genuinely maturing versus hype, but it reflects one consultancy's client base and updates twice a year.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [OpenClaw inbox deletion](../../references/real-world-incidents.md#openclaw-inbox-deletion)
+- [OpenAI agent breach of Hugging Face](../../references/real-world-incidents.md#openai-agent-breach-of-hugging-face)
+
 ## Suggested source types
 
 - Official model and platform documentation

@@ -31,6 +31,12 @@ Use current, authoritative and primary sources where practical.
   expectations or genuinely ready to deliver. The full underlying report is paid; the linked
   article is Gartner's own free summary.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [iTutorGroup age discrimination](../../references/real-world-incidents.md#itutorgroup-age-discrimination)
+
 ## Suggested source types
 
 - Official model and platform documentation

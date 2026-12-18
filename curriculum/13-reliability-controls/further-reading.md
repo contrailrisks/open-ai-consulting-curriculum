@@ -10,6 +10,14 @@ Use current, authoritative and primary sources where practical.
 - **Claude API error handling and status code reference (Anthropic).** https://platform.claude.com/docs/en/api/errors — official documentation distinguishing retryable from non-retryable failures and idempotency concerns, relevant to designing input, output and escalation controls at the system boundary.
 - **"Hidden Technical Debt in Machine Learning Systems" (D. Sculley et al., Google, NeurIPS 2015).** https://papers.neurips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf — a peer-reviewed paper on how ML systems accumulate hidden failure modes (entanglement, feedback loops, undeclared consumers); predates generative AI but the systemic-risk framing still applies directly to control design and ownership.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [Air Canada chatbot](../../references/real-world-incidents.md#air-canada-chatbot)
+- [OpenClaw inbox deletion](../../references/real-world-incidents.md#openclaw-inbox-deletion)
+- [OpenAI agent breach of Hugging Face](../../references/real-world-incidents.md#openai-agent-breach-of-hugging-face)
+
 ## Suggested source types
 
 - Official model and platform documentation

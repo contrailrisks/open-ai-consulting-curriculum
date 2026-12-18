@@ -73,7 +73,7 @@ case-studies/     Running and alternative scenarios
 templates/        Reusable consulting documents
 examples/         Worked examples
 labs/             Small vendor-neutral practical labs
-references/       Glossary, standards map and reading guidance
+references/       Glossary, standards map, reading guidance and real-world incidents
 rfcs/             Proposals for significant curriculum changes
 .github/          Issue and pull request templates
 ```

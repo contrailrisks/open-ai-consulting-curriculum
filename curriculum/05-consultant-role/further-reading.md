@@ -23,6 +23,12 @@ Use current, authoritative and primary sources where practical.
   A practitioner perspective on applying iterative, feedback-driven delivery habits, rather
   than big upfront plans, to AI advisory work.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [Deloitte Australia report](../../references/real-world-incidents.md#deloitte-australia-report)
+
 ## Suggested source types
 
 - Official model and platform documentation

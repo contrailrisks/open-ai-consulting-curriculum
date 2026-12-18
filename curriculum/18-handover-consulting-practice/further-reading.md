@@ -10,6 +10,12 @@ Use current, authoritative and primary sources where practical.
 - **EU Artificial Intelligence Act, Regulation (EU) 2024/1689 (European Union, in force from August 2024).** https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai — relevant where a handover includes compliance obligations that continue after the consultant leaves, particularly documentation and AI literacy requirements; a regional regulation, so confirm applicability to the client's jurisdiction and check for amendments before citing specific articles.
 - **"AI at Work 2025: Momentum Builds, but Gaps Remain" (Boston Consulting Group, 2025).** https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain — relevant to setting realistic executive expectations during handover about what adoption and value realisation look like after a consultant leaves; BCG has a commercial interest in this advisory space.
 
+## Real-world cases
+
+Documented incidents from the [real-world incidents casebook](../../references/real-world-incidents.md) that illustrate this module's failure modes:
+
+- [Deloitte Australia report](../../references/real-world-incidents.md#deloitte-australia-report)
+
 ## Suggested source types
 
 - Official model and platform documentation

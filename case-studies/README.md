@@ -16,3 +16,6 @@ process, data inventory, facilitator event injects and a small sample dataset), 
 [`examples/`](../examples/README.md) has a set of worked deliverables for each one. Contributors
 can propose additional cases through an RFC, following the depth established by the cases
 above.
+
+These cases are fictional. For documented incidents involving real deployed systems, see the
+[real-world incidents casebook](../references/real-world-incidents.md).

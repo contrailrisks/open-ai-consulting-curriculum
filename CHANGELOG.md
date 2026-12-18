@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.5.0 - 2026-12-18
+
+- Added `references/real-world-incidents.md`, a casebook of twelve documented AI incidents
+  (including the Air Canada tribunal ruling, the NYC MyCity chatbot, the Deloitte Australia
+  report and the EchoLeak prompt injection), each verified against primary or reputable sources
+  and mapped to the relevant modules
+- Added "Evidence from practice" sections to modules 15 (economics) and 16 (adoption) with
+  measured studies: METR's developer RCT, Brynjolfsson et al., Dell'Acqua et al., Klarna's
+  reversal, McKinsey and MIT NANDA survey data, automation bias in radiology, the Taobao
+  hand-over experiment and the AI voice interviewer field experiment
+- Linked relevant incidents from the further reading of modules 04, 05, 07, 10, 11, 13, 14, 16,
+  17 and 18, and added the new studies to the further reading of modules 15 and 16
+
 ## 0.4.1 - 2026-08-27
 
 - Added `docs/body-of-knowledge/togaf-alignment.md`, proposing how the six BoK knowledge

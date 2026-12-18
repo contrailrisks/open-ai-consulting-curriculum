@@ -60,6 +60,44 @@ stating what the human reviewer is accountable for, and what the organisation ac
 system limitation rather than a reviewer's oversight - resolves more resistance than any amount
 of enthusiasm-building communication.
 
+## Evidence from practice
+
+Three bodies of evidence bear directly on adoption design. As with any study, cite the version
+and design, and note where results come from a single firm or a working paper.
+
+**Human review is weaker than it looks.** In an experiment published in *Radiology* in 2023
+(Dratsch et al.), 27 radiologists read mammograms with suggestions they believed came from an AI
+system; some suggestions were deliberately wrong. Inexperienced readers were correct on about 80%
+of cases when the suggestion was right, but on about 20% when it was wrong. Even very
+experienced readers fell from about 82% to about 46%. This is automation bias: a reviewer shown
+a confident suggestion tends to follow it. A design that relies on "a human checks every output"
+must make that check real, for example by showing the source before the suggestion, sampling
+outputs for independent review, and making the reviewer's accountability explicit, which the
+authors also suggest.
+
+**How a hand-over to a person is designed matters.** In a randomised field experiment on
+Alibaba's Taobao platform covering 680,676 customer-service chats in August 2024, chats the AI
+was allowed to handle received ratings 0.412 points lower on a five-point scale than the human-
+only control. The cost depended on how people got involved: when a person took over because the
+AI reached a technical limit, ratings were about the same as human-only chats, but when a person
+took over only after the customer became frustrated, ratings were 0.928 points lower and repeat
+contacts rose (Wang et al., [arXiv 2605.14830](https://arxiv.org/abs/2605.14830), 2026 preprint;
+the hand-over breakdown relies on matching rather than random assignment). Deciding in advance
+which conversations go to a person, rather than escalating after something has gone wrong, is
+an adoption design decision, not a technical detail.
+
+**Users can accept AI when the design is transparent and a person still decides.** In a
+pre-registered field experiment with about 70,000 job applicants randomly assigned to a human or
+an AI voice interviewer, with human recruiters making all hiring decisions, the AI group received
+12% more job offers and 18% more job starts, retention was higher over the following months, and
+78% of applicants chose the AI interviewer when offered the choice (Jabarian and Henkel, *Voice
+AI in Firms*, working paper, 2025–2026). The partner firm was a single recruitment company. The
+point for adoption is not that AI interviews are better, but that acceptance followed from a
+clearly bounded role with a person accountable for the decision.
+
+See also the [real-world incidents casebook](../../references/real-world-incidents.md),
+including the Cursor support bot, where an unlabelled AI reply eroded customer trust within days.
+
 ## Applying the ideas to Northstar
 
 Event inject 4 makes the accountability problem concrete: senior consultants refuse to review
